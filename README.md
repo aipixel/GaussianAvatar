@@ -51,7 +51,7 @@ smpl_files
    └── SMPLX_NEUTRAL.npz
 ```
 
-- Data: download the provided data from [OneDrive](https://hiteducn0-my.sharepoint.com/:f:/g/personal/lx_hu_hit_edu_cn/EsGcL5JGKhVGnaAtJ-rb1sQBR4MwkdJ9EWqJBIdd2mpi2w?e=KnloBM). These data include ```assets.zip```, ```gs_data.zip``` and ```pretrained_models.zip```. Please unzip ```assets.zip``` to the corresponding folder in the repository and unzip others to `gs_data_path` and `pretrained_models_path`.
+- Data: download the provided data from [GoogleDrive](https://drive.google.com/drive/folders/1Iwpx_L1T_GwRcINxpAQHEp5kH8KQE5uy?usp=drive_link). These data include ```assets.zip```, ```gs_data.zip``` and ```pretrained_models.zip```. Please unzip ```assets.zip``` to the corresponding folder in the repository and unzip others to `gs_data_path` and `pretrained_models_path`.
 
 
 ## Run on People Snapshot dataset
